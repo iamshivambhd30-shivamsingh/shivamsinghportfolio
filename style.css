@@ -1,0 +1,391 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'merriweather', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+header {
+    background: #101f3c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: orange;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 550px;
+    background: linear-gradient(135deg, #101f3c, #174b80);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+  
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: #38bdf8;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.welcome) {
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Hero Section with Profile Image */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 0 0 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        flex: auto;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 260px;
+    }
+
+    .hero-buttons {
+        align-items: center;
+    }
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #101f3c;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.btn.outline {
+    border: 2px solid white;
+    color: white;
+    background: transparent;
+}
+
+.btn.outline:hover {
+    background: white;
+    color: #101f3c;
+}
+
+/* COMMON SECTION */
+.section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #101f3c;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.light-bg {
+    background: #f1f5f9;
+}
+
+/* ABOUT SECTION */
+.about-content {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+}
+
+.about-text h3 {
+    color: #174b80;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+.about-info {
+    background: #f1f5f9;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #38bdf8;
+}
+
+/* SKILLS SECTION */
+.skills-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.skill-card h3 {
+    color: #174b80;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* EXPERIENCE SECTION */
+.experience-card {
+    max-width: 850px;
+    margin: auto;
+    background: #f1f5f9;
+    padding: 30px;
+    border-left: 5px solid #174b80;
+    border-radius: 8px;
+}
+
+.experience-card h3 {
+    color: #174b80;
+    font-size: 24px;
+}
+
+.experience-card h4 {
+    font-size: 19px;
+    margin: 8px 0;
+}
+
+.experience-date {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.experience-card ul {
+    padding-left: 22px;
+}
+
+/* EDUCATION SECTION */
+.education-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.education-card h3 {
+    color: #174b80;
+}
+
+/* CONTACT SECTION */
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    background: #f1f5f9;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-content p {
+    margin-bottom: 15px;
+}
+
+.contact-content a {
+    color: #174b80;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #101f3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 7%;
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .experience-card {
+        padding: 20px;
+    }
+}
